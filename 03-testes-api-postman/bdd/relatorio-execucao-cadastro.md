@@ -33,6 +33,6 @@ Registrar os resultados dos casos de teste de cadastro de usuários da API Serve
 
 ## Evidências
 
-- [CT-CAD-01 — cadastro válido](../evidencias/cadastro-usuario-temporario.png)
-- [CT-CAD-02 — resultados dos testes Postman](../evidencias/cadastro-email-duplicado-testes.png)
-- [CT-CAD-02 — resposta da API](../evidencias/cadastro-email-duplicado-resposta.png)
+- [CT-CAD-01 - cadastro válido](../evidencias/cadastro-usuario-temporario.png)
+- [CT-CAD-02 - resultados dos testes Postman](../evidencias/cadastro-email-duplicado-testes.png)
+- [CT-CAD-02 - resposta da API](../evidencias/cadastro-email-duplicado-resposta.png)
