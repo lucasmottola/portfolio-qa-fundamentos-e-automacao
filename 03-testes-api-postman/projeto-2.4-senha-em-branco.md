@@ -22,9 +22,9 @@ mas contém uma string vazia.
 
 ## Testes no Postman
 
-- `Status code é 400 Bad Request` — **PASSOU**
-- `Resposta informa que a senha não pode ficar em branco` — **PASSOU**
-- `Resposta de erro segue o schema de password` — **PASSOU**
+- `Status code é 400 Bad Request` - **PASSOU**
+- `Resposta informa que a senha não pode ficar em branco` - **PASSOU**
+- `Resposta de erro segue o schema de password` - **PASSOU**
 
 ## Schema validado
 
