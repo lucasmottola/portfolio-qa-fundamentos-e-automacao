@@ -1,4 +1,4 @@
-describe("Login — usuário bloqueado no SauceDemo", () => {
+describe("Login - usuário bloqueado no SauceDemo", () => {
   beforeEach(() => {
     cy.visit("/");
   });
